@@ -1,0 +1,16 @@
+tag,emissor,n,cfo_med_khz,cfo_std_khz,cfo_med_ppm
+hotspot_d0p5m,d0:cf:0e:xx:xx:xx,1744,15.203,2.816,6.24
+hotspot_d0p5m,cliente,68,15.489,0.301,6.36
+hotspot_d0p5m,AP (hotspot),5,29.859,0.279,12.25
+hotspot_d1m,d0:cf:0e:xx:xx:xx,1719,14.968,2.671,6.14
+hotspot_d1m,cliente,62,14.848,0.753,6.09
+hotspot_d1m,AP (hotspot),46,31.675,0.576,13.0
+hotspot_d3m,d0:cf:0e:xx:xx:xx,738,14.265,4.186,5.85
+hotspot_d3m,cliente,138,15.19,0.426,6.23
+hotspot_d3m,AP (hotspot),20,32.772,0.686,13.45
+hotspot_d3m,5c:b1:3e:xx:xx:xx,6,5.161,1.795,2.12
+hotspot_d6m,d0:cf:0e:xx:xx:xx,567,13.986,4.649,5.74
+hotspot_d6m,cliente,192,15.772,0.563,6.47
+hotspot_d6m,5c:b1:3e:xx:xx:xx,15,7.103,5.261,2.91
+hotspot_d8m,d0:cf:0e:xx:xx:xx,801,13.29,4.512,5.45
+hotspot_d8m,cliente,122,15.721,0.329,6.45

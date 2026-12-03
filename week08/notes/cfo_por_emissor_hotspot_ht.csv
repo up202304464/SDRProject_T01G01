@@ -1,0 +1,6 @@
+tag,emissor,n,cfo_med_khz,cfo_std_khz,cfo_med_ppm
+hotspot_ht_g40,d0:cf:0e:xx:xx:xx,744,14.15,3.722,5.81
+hotspot_ht_g40,cliente,48,14.238,2.837,5.84
+hotspot_exec_g40,d0:cf:0e:xx:xx:xx,1760,13.014,4.13,5.34
+hotspot_exec_g40,cliente,171,13.643,0.311,5.6
+hotspot_exec_g40,AP (hotspot),90,30.629,0.447,12.57

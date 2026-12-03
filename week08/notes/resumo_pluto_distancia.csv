@@ -1,0 +1,6 @@
+tag,fc_mhz,duracao_s,signal_ok_gr,crc_ok,razao_crc_signal,tramas_min,overflows,mgmt,ctrl,dados,snr_med_db,cfo_med_hz,cfo_med_ppm,n_emissores,rts,rts_com_cts,bssids_beacon,beacon_intervalo_med_ms,n_Beacon,n_ProbeResp,n_ProbeReq,n_Action,n_RTS,n_CTS,n_ACK,n_BlockAck,n_BlockAckReq,n_Data,n_QoS_Data,n_Null,n_QoS_Null,enc0,enc1,enc2,enc3,enc4,enc5,enc6,enc7,para_cliente,ack_para_cliente,do_cliente,snr_ack_cliente_db,razao_ack_ping,do_ap,beacons_ap
+hotspot_d0p5m,2437.0,123.36,-1,3434,,1670.3,-1,0,3361,73,10.27,15414.7,6.33,3,0,0,0,,0,0,0,0,0,1492,125,1744,0,0,73,0,0,3238,0,2,0,129,3,3,59,82,77,68,27.91,0.642,5,0
+hotspot_d1m,2437.0,123.84,4144,3602,0.869,1745.2,62,0,3494,108,10.05,15120.3,6.2,3,0,0,0,,0,0,0,0,0,1649,126,1719,0,1,94,0,13,3403,0,2,1,105,1,1,89,112,67,62,33.74,0.558,46,0
+hotspot_d3m,2437.0,123.31,-1,1714,,834.0,-1,0,1556,158,6.36,15188.2,6.23,4,0,0,0,,0,0,0,0,0,632,180,744,0,0,69,0,89,1503,0,15,0,127,2,12,55,122,102,138,21.77,0.85,20,0
+hotspot_d6m,2437.0,123.59,-1,1517,,736.4,-1,0,1323,194,6.41,15548.1,6.38,4,0,0,0,,0,0,0,0,0,502,239,582,0,0,93,0,101,1236,0,11,0,179,2,18,71,110,108,192,15.93,0.9,2,0
+hotspot_d8m,2437.0,123.14,-1,1720,,838.1,-1,0,1598,122,5.76,14698.8,6.03,3,0,0,0,,0,0,0,0,0,682,112,804,0,0,43,0,79,1607,0,11,0,59,0,9,34,43,43,122,10.54,0.358,0,0

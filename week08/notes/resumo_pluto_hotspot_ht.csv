@@ -1,0 +1,3 @@
+tag,fc_mhz,duracao_s,signal_ok_gr,crc_ok,razao_crc_signal,tramas_min,overflows,mgmt,ctrl,dados,snr_med_db,cfo_med_hz,cfo_med_ppm,n_emissores,rts,rts_com_cts,bssids_beacon,beacon_intervalo_med_ms,n_Beacon,n_ProbeResp,n_ProbeReq,n_Action,n_RTS,n_CTS,n_ACK,n_BlockAck,n_BlockAckReq,n_Data,n_QoS_Data,n_Null,n_QoS_Null,enc0,enc1,enc2,enc3,enc4,enc5,enc6,enc7,para_cliente,ack_para_cliente,do_cliente,snr_ack_cliente_db,do_ap,beacons_ap
+hotspot_ht_g40,2437.0,58.7,2214,1467,0.663,1499.5,33,0,1433,34,7.77,14232.1,5.84,3,0,0,0,,0,0,0,0,0,662,11,759,0,0,0,0,34,1447,0,0,0,20,0,0,0,13,13,48,23.63,2,0
+hotspot_exec_g40,2437.0,216.18,-1,3798,,1054.1,-1,0,3790,8,6.9,13703.6,5.62,3,136,110,0,,0,0,0,0,136,1720,57,1877,0,0,0,0,8,3406,0,0,0,392,0,0,0,195,75,171,35.11,90,0

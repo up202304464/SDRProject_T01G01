@@ -1,0 +1,9 @@
+tag,emissor,n,cfo_med_khz,cfo_std_khz,cfo_med_ppm
+hotspot_g0,84:7b:57:xx:xx:xx,48,15.853,0.624,6.51
+hotspot_g10,84:7b:57:xx:xx:xx,32,14.945,0.395,6.13
+hotspot_g20,84:7b:57:xx:xx:xx,7,15.32,0.367,6.29
+hotspot_g30,84:7b:57:xx:xx:xx,27,14.706,0.302,6.03
+hotspot_g30,7a:58:d6:xx:xx:xx,9,36.384,0.289,14.93
+hotspot_g40,7a:58:d6:xx:xx:xx,36,35.812,0.363,14.69
+hotspot_g50,7a:58:d6:xx:xx:xx,11,36.034,0.35,14.79
+hotspot_g60,7a:58:d6:xx:xx:xx,8,36.04,0.429,14.79
