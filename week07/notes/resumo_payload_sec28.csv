@@ -1,0 +1,5 @@
+amostra,signal_ok,service_all_zero,crc_ok_python,crc_ok_gnuradio,crc_fail_python
+sim,771,771,771,771,0
+s36,581,577,565,648,16
+s100,147,129,79,411,68
+s6,210,179,116,174,94

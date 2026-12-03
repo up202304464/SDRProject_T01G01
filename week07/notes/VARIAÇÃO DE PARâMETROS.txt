@@ -1,0 +1,10 @@
+VARIAÇÃO DE PARâMETROS
+
+luisa_costa@DESKTOP-RNVBNC9:/mnt/c/Users/luisa/SDRProject_T01G01/week07/data$ wc -l telemetria_s36*.csv
+   649 telemetria_s36.csv       - th = 0.56 e w = 48
+   645 telemetria_s36_th045.csv - threshold baixo = 0.45 e w = 48
+   643 telemetria_s36_th070.csv - threshold alto = 0.70  e w = 48
+   647 telemetria_s36_w32.csv   - window curto = 32 e th = 0.56
+   645 telemetria_s36_w64.csv   - window longo = 64 e th = 0.56
+  3229 total
+

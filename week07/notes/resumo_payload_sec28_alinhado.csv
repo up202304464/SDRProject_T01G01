@@ -1,0 +1,5 @@
+amostra,tramas,signal_ok_py,signal_ok_gr,truncadas_py,service_ok,crc_ok_py,crc_ok_gr,ambos,so_gr,so_py,nenhum,gr_sem_par,fcs_diferente
+sim,772,772,772,1,771,771,771,771,0,0,1,0,0
+s36,1440,766,768,44,686,642,648,640,8,2,790,0,0
+s100,1367,659,673,42,449,250,411,225,186,25,931,0,0
+s6,4890,1149,1212,322,266,134,174,129,45,5,4711,0,0
